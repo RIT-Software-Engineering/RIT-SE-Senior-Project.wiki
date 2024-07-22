@@ -6,7 +6,8 @@ RIT Senior Project [version] Release Checklist:
 [] PR 
 [] Release Notes
 [] Ensure all issues are updated and closed
-[] 
+[] Push to Release
+[] Update documentation within repository
 
 
 
